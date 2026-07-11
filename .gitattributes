@@ -1,0 +1,5 @@
+# Keep source and documentation checksums stable across platforms.
+* text=auto eol=lf
+
+# Binary README artwork must never receive line-ending conversion.
+*.jpg binary

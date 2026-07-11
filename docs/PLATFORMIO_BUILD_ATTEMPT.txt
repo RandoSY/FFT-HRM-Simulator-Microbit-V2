@@ -1,0 +1,9 @@
+Processing fft_hrm_sim_microbit_v2 (platform: https://github.com/h2zero/platform-n-able.git#1.2.0; board: bbcmicrobitv2; framework: arduino)
+--------------------------------------------------------------------------------
+Platform Manager: Installing git+https://github.com/h2zero/platform-n-able.git#1.2.0
+git version 2.47.3
+Cloning into '/home/oai/.platformio/.cache/tmp/pkg-installing-cqvd7j0o'...
+fatal: unable to access 'https://github.com/h2zero/platform-n-able.git/': Could not resolve host: github.com
+VCSBaseException: VCS: Could not process command ['git', 'clone', '--recursive', '--depth', '1', '--branch', '1.2.0', 'https://github.com/h2zero/platform-n-able.git', '/home/oai/.platformio/.cache/tmp/pkg-installing-cqvd7j0o']
+
+EXIT_STATUS=1
